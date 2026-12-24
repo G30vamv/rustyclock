@@ -9,3 +9,5 @@ lto = true
 codegen-units = 1
 panic = "abort"
 strip = true
+[dependencies]
+windows = { version = "0.62", features = ["Media_Control", "Storage_Streams"] }
