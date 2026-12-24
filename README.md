@@ -1,53 +1,79 @@
-# rustyclock
+<div align="center">
+
+# 🕒 rustyclock
+
+**Tu escritorio, con la hora y tu música a la vista.**<br>
+*Your desktop, with the time and your music in sight.*
+
+![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
+![Rust](https://img.shields.io/badge/Made_with-Rust-B7410E)
+
+[⬇️ Descargar / Download](https://github.com/G30vamv/rustyclock/releases) · [🇬🇧 English](#english) · [🇪🇸 Español](#español)
+
+</div>
+
+---
 
 ## English
 
-A lightweight desktop clock for Windows 11, written in Rust with no external crates.
+Hi! rustyclock is a small, pretty clock that lives on your desktop. Your other apps open on top of it, and it stays out of your way. The app itself is in Spanish.
 
-- Stays pinned to the desktop, with other apps on top
-- Live time, date and seconds bar
-- Themes, sizes, transparency, 12/24 h and start with Windows
-- Right click for the menu, left drag to move it
+### ✨ What it does
 
-**Download:** get `rustyclock.exe` from [Releases](https://github.com/G30vamv/rustyclock/releases).
+- 🕒 Live time and date, with big, clean numbers
+- 🎵 Shows what's playing, with cover art and progress
+- 🎨 8 gradient themes, plus sizes and transparency
+- 🪄 Subtle animations
+- 🚀 Can start with Windows
 
-**Build:** `cargo run --release`
+### 🖱️ How to use it
 
-### Resource usage
+Download `rustyclock.exe` and open it. **Left drag** to move it, **right click** for the menu. Windows may warn you because the app isn't signed.
 
-Measured over 1 minute at idle on my Windows 11 PC:
+### 📊 Before and now
 
-| Resource | Result |
-|---|---|
-| Private RAM | 2.9 MB |
-| Working set | 19.3 MB |
-| CPU (whole PC) | 0.026 % |
-| CPU (one core) | 0.31 % |
-| Disk and other I/O | 0 KB |
-| Threads / handles | 2 / 158 |
+| | Before (no music) | Now (music on) |
+|---|---|---|
+| Private RAM | 2.9 MB | 5.6 MB |
+| Working set | 19.3 MB | 31.4 MB |
+| CPU | 0.026 % | 0.001 % |
+| GPU | No usage registered | 0.000 % |
+
+The music feature uses a bit more memory. Each column is a 1-minute test on one Windows 11 PC, so your numbers may differ.
+
+---
 
 ## Español
 
-Un reloj de escritorio ligero para Windows 11, hecho en Rust sin librerías externas.
+¡Hola! rustyclock es un reloj pequeño y bonito que vive en tu escritorio. Tus otras apps se abren encima y él no estorba.
 
-- Se queda pegado al escritorio, con las otras apps encima
-- Hora en vivo, fecha y barra de segundos
-- Temas, tamaños, transparencia, 12/24 h y arranque con Windows
-- Clic derecho para el menú, arrastra con clic izquierdo para moverlo
+### ✨ Qué hace
 
-**Descarga:** baja `rustyclock.exe` desde [Releases](https://github.com/G30vamv/rustyclock/releases).
+- 🕒 Hora y fecha en vivo, con números grandes y limpios
+- 🎵 Muestra lo que suena, con portada y progreso
+- 🎨 8 temas con degradado, además de tamaños y transparencia
+- 🪄 Animaciones sutiles
+- 🚀 Puede arrancar con Windows
 
-**Compilar:** `cargo run --release`
+### 🖱️ Cómo se usa
 
-### Uso de recursos
+Descarga `rustyclock.exe` y ábrelo. **Arrastra con clic izquierdo** para moverlo y usa **clic derecho** para el menú. Windows puede mostrar un aviso porque la app no está firmada.
 
-Medido durante 1 minuto en reposo en mi PC con Windows 11:
+### 📊 Antes y ahora
 
-| Recurso | Resultado |
-|---|---|
-| RAM privada | 2.9 MB |
-| RAM total | 19.3 MB |
-| CPU (todo el PC) | 0.026 % |
-| CPU (un núcleo) | 0.31 % |
-| Disco y otra E/S | 0 KB |
-| Hilos / handles | 2 / 158 |
+| | Antes (sin música) | Ahora (con música) |
+|---|---|---|
+| RAM privada | 2.9 MB | 5.6 MB |
+| RAM total | 19.3 MB | 31.4 MB |
+| CPU | 0.026 % | 0.001 % |
+| GPU | Sin uso registrado | 0.000 % |
+
+La función de música usa un poco más de memoria. Cada columna es una prueba de 1 minuto en un PC con Windows 11, así que tus números pueden variar.
+
+---
+
+## 🛠️ Compilar / Build
+
+```bash
+cargo run --release
+```
