@@ -8,6 +8,8 @@
 ![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
 ![Rust](https://img.shields.io/badge/Made_with-Rust-B7410E)
 
+![rustyclock mostrando la hora y la música](image.png)
+
 [⬇️ Descargar / Download](https://github.com/G30vamv/rustyclock/releases) · [🇬🇧 English](#english) · [🇪🇸 Español](#español)
 
 </div>
